@@ -1,0 +1,9 @@
+experiment,split,both_correct,svm_only,xlmr_only,both_wrong
+E1,Real,36,9,12,10
+E1,Synthetic,11,4,2,1
+E2,Real,30,17,12,8
+E2,Synthetic,12,1,2,3
+E3,Real,39,10,8,10
+E3,Synthetic,2,1,2,13
+E4,Real,38,9,10,10
+E4,Synthetic,5,0,1,12

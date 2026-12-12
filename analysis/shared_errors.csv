@@ -1,0 +1,68 @@
+experiment,split,Case_ID,reference,svm,xlmr
+E1,Real,REAL_003,Limited,Minimal or No Risk,Minimal or No Risk
+E1,Real,REAL_016,Limited,High,Minimal or No Risk
+E1,Real,REAL_026,Limited,Minimal or No Risk,Minimal or No Risk
+E1,Real,REAL_167,Limited,Minimal or No Risk,Minimal or No Risk
+E1,Real,REAL_186,Limited,Minimal or No Risk,Minimal or No Risk
+E1,Real,REAL_221,High,Minimal or No Risk,Minimal or No Risk
+E1,Real,REAL_273,Limited,Minimal or No Risk,Minimal or No Risk
+E1,Real,REAL_385,High,Minimal or No Risk,Minimal or No Risk
+E1,Real,REAL_459,Limited,High,High
+E1,Real,REAL_507,Limited,Minimal or No Risk,Minimal or No Risk
+E1,Synthetic,SYN_110,High,Limited,Limited
+E2,Real,REAL_003,Limited,Minimal or No Risk,Minimal or No Risk
+E2,Real,REAL_016,Limited,Minimal or No Risk,Minimal or No Risk
+E2,Real,REAL_026,Limited,Minimal or No Risk,Minimal or No Risk
+E2,Real,REAL_186,Limited,Minimal or No Risk,Minimal or No Risk
+E2,Real,REAL_192,Limited,Minimal or No Risk,High
+E2,Real,REAL_403,Limited,High,High
+E2,Real,REAL_444,Minimal or No Risk,Limited,Limited
+E2,Real,REAL_459,Limited,High,High
+E2,Synthetic,SYN_024,High,Unacceptable,Unacceptable
+E2,Synthetic,SYN_054,Unacceptable,High,High
+E2,Synthetic,SYN_092,Unacceptable,Limited,Limited
+E3,Real,REAL_003,Limited,Minimal or No Risk,Minimal or No Risk
+E3,Real,REAL_016,Limited,High,High
+E3,Real,REAL_026,Limited,Minimal or No Risk,Minimal or No Risk
+E3,Real,REAL_175,Minimal or No Risk,Limited,Limited
+E3,Real,REAL_186,Limited,Minimal or No Risk,Minimal or No Risk
+E3,Real,REAL_221,High,Minimal or No Risk,Minimal or No Risk
+E3,Real,REAL_273,Limited,High,Minimal or No Risk
+E3,Real,REAL_331,High,Limited,Limited
+E3,Real,REAL_444,Minimal or No Risk,Limited,Limited
+E3,Real,REAL_459,Limited,High,High
+E3,Synthetic,SYN_024,High,Limited,Minimal or No Risk
+E3,Synthetic,SYN_049,Unacceptable,Minimal or No Risk,Minimal or No Risk
+E3,Synthetic,SYN_054,Unacceptable,High,High
+E3,Synthetic,SYN_056,Unacceptable,Minimal or No Risk,Minimal or No Risk
+E3,Synthetic,SYN_058,Unacceptable,Minimal or No Risk,Limited
+E3,Synthetic,SYN_075,Unacceptable,Limited,Limited
+E3,Synthetic,SYN_088,Unacceptable,Limited,Limited
+E3,Synthetic,SYN_092,Unacceptable,Limited,Limited
+E3,Synthetic,SYN_094,Unacceptable,High,Minimal or No Risk
+E3,Synthetic,SYN_096,Unacceptable,Limited,Limited
+E3,Synthetic,SYN_099,High,Limited,Limited
+E3,Synthetic,SYN_101,High,Limited,Limited
+E3,Synthetic,SYN_110,High,Limited,Limited
+E4,Real,REAL_003,Limited,Minimal or No Risk,Minimal or No Risk
+E4,Real,REAL_016,Limited,Minimal or No Risk,High
+E4,Real,REAL_192,Limited,Minimal or No Risk,High
+E4,Real,REAL_221,High,Minimal or No Risk,Minimal or No Risk
+E4,Real,REAL_238,Minimal or No Risk,Limited,High
+E4,Real,REAL_331,High,Limited,Limited
+E4,Real,REAL_348,Limited,High,High
+E4,Real,REAL_405,Limited,High,High
+E4,Real,REAL_444,Minimal or No Risk,Limited,Limited
+E4,Real,REAL_459,Limited,High,High
+E4,Synthetic,SYN_024,High,Minimal or No Risk,Limited
+E4,Synthetic,SYN_049,Unacceptable,Minimal or No Risk,Minimal or No Risk
+E4,Synthetic,SYN_054,Unacceptable,High,High
+E4,Synthetic,SYN_056,Unacceptable,Minimal or No Risk,Minimal or No Risk
+E4,Synthetic,SYN_058,Unacceptable,Minimal or No Risk,Limited
+E4,Synthetic,SYN_075,Unacceptable,Limited,Limited
+E4,Synthetic,SYN_088,Unacceptable,Limited,Limited
+E4,Synthetic,SYN_092,Unacceptable,Limited,Limited
+E4,Synthetic,SYN_094,Unacceptable,Limited,Limited
+E4,Synthetic,SYN_096,Unacceptable,Limited,Limited
+E4,Synthetic,SYN_101,High,Limited,Minimal or No Risk
+E4,Synthetic,SYN_110,High,Limited,Limited

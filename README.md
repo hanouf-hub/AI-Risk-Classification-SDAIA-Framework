@@ -20,7 +20,7 @@ XLM-R model checkpoints are too large for GitHub and are stored in the `xlmr_out
 | `xlmr_results/` | XLM-R test results, validation and test predictions. |
 | `annotation_agreement/` | Per-case labels from both annotators for batches 1 and 2, with a script that reproduces the agreement scores. |
 | `Annotation_Guidelines.pdf` | Labeling rules used by the annotators. |
-| `analysis/bootstrap_compare.py` | Bootstrap comparison of the two models on the real test set. |
+| `analysis/` | Paper analyses from the released predictions: `recompute_metrics.py` recomputes all reported metrics, per-type and seven-column scores and paired errors; `bootstrap_compare.py` compares the two models; `xlmr_epoch_history.csv` records the XLM-R training curves. |
 | `requirements.txt` | Python dependency manifest. |
 | `README.md` | This guide. |
 

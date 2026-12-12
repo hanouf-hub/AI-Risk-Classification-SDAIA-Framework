@@ -1,0 +1,19 @@
+Case_ID,True_Label,Predicted_Label,True_R01,Pred_R01,True_R02,Pred_R02,True_R03,Pred_R03,True_R04,Pred_R04,True_R05,Pred_R05,True_R06,Pred_R06,True_R07,Pred_R07,Has_Types
+SYN_024,High,Unacceptable,1,1,0,0,0,0,0,0,1,1,0,1,0,0,1
+SYN_028,Limited,High,0,0,0,1,1,0,0,0,0,1,0,0,0,1,1
+SYN_032,Limited,Limited,0,0,0,1,1,1,0,0,1,0,0,0,0,1,1
+SYN_042,Minimal or No Risk,Minimal or No Risk,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+SYN_049,Unacceptable,Unacceptable,1,1,0,0,0,0,0,0,1,1,0,1,0,0,1
+SYN_054,Unacceptable,Unacceptable,1,1,0,0,0,0,0,1,1,1,0,1,0,0,1
+SYN_056,Unacceptable,Unacceptable,1,1,0,0,0,0,0,1,1,1,0,1,0,0,1
+SYN_058,Unacceptable,Unacceptable,1,1,0,0,0,0,0,1,0,1,1,1,0,0,1
+SYN_075,Unacceptable,Unacceptable,1,1,0,0,0,0,0,1,1,1,0,1,0,0,1
+SYN_088,Unacceptable,Unacceptable,0,1,0,0,0,0,1,1,0,1,0,0,1,0,1
+SYN_092,Unacceptable,Unacceptable,0,1,0,0,0,0,1,1,1,1,0,0,0,0,1
+SYN_094,Unacceptable,Unacceptable,0,1,0,0,0,0,1,1,0,1,0,1,1,0,1
+SYN_096,Unacceptable,Unacceptable,0,1,0,0,0,0,1,1,0,1,0,0,1,0,1
+SYN_099,High,Limited,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1
+SYN_101,High,High,1,1,0,1,0,0,0,0,0,1,0,0,1,1,1
+SYN_110,High,Limited,1,1,0,0,0,0,0,0,0,1,0,0,1,1,1
+SYN_116,Limited,Minimal or No Risk,0,0,0,0,1,1,0,0,0,0,0,0,1,1,1
+SYN_123,Minimal or No Risk,Minimal or No Risk,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1

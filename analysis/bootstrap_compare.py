@@ -2,6 +2,7 @@ import io, zipfile
 import numpy as np, pandas as pd
 from sklearn.metrics import f1_score
 
+# مقارنة النموذجين على الاختبار الحقيقي
 LABELS = ["High", "Limited", "Minimal or No Risk"]
 svm_zip = zipfile.ZipFile("../SVM_Results_Complete.zip")
 rng = np.random.default_rng(20261209)

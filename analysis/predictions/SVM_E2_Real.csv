@@ -1,0 +1,68 @@
+Case_ID,True_Label,Predicted_Label,Has_Types,True_R01,Pred_R01,True_R02,Pred_R02,True_R03,Pred_R03,True_R04,Pred_R04,True_R05,Pred_R05,True_R06,Pred_R06,True_R07,Pred_R07
+REAL_003,Limited,Minimal or No Risk,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+REAL_016,Limited,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_022,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_025,High,High,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_026,Limited,Minimal or No Risk,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+REAL_031,High,High,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_049,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_068,High,Limited,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_079,High,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_081,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_083,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_099,Limited,Limited,1,0,0,0,1,0,0,0,0,0,0,0,0,1,1
+REAL_108,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_110,Minimal or No Risk,Minimal or No Risk,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+REAL_115,Minimal or No Risk,Limited,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_121,Limited,Limited,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0
+REAL_125,Minimal or No Risk,Limited,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_129,Limited,Limited,1,0,0,0,0,1,0,0,0,0,0,0,0,1,1
+REAL_135,Limited,Limited,1,0,0,0,0,1,1,1,0,0,0,0,0,0,1
+REAL_137,Limited,Limited,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1
+REAL_151,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_156,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_157,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,1,1,0,0,0,0,0,0,0,1
+REAL_161,High,Limited,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_167,Limited,Limited,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+REAL_168,High,High,1,1,1,0,0,0,0,0,0,1,1,0,0,0,0
+REAL_175,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_186,Limited,Minimal or No Risk,1,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+REAL_192,Limited,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_194,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_221,High,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_222,Limited,Limited,1,0,0,0,1,0,0,0,0,0,0,0,0,1,1
+REAL_228,Limited,Minimal or No Risk,1,1,0,1,0,0,0,0,0,0,0,0,0,0,1
+REAL_230,High,High,1,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+REAL_238,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_262,Limited,Limited,1,0,0,0,1,1,0,0,0,0,0,0,0,1,1
+REAL_270,High,High,1,1,1,0,0,0,0,0,0,1,1,0,0,0,1
+REAL_273,Limited,Limited,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_288,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_301,High,High,1,0,0,0,0,0,0,0,0,1,0,0,0,1,1
+REAL_307,Limited,Limited,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1
+REAL_309,High,High,1,0,0,0,0,0,0,0,0,1,0,0,0,1,1
+REAL_323,High,High,1,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+REAL_331,High,High,1,1,1,0,0,0,0,0,0,1,0,0,0,1,0
+REAL_335,High,High,1,1,1,1,1,0,0,0,0,0,0,0,0,1,1
+REAL_343,High,High,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1
+REAL_346,High,High,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_348,Limited,High,1,0,0,0,1,0,0,0,0,0,0,0,0,1,1
+REAL_351,High,High,1,1,0,1,1,0,0,0,0,0,0,0,0,1,1
+REAL_357,High,High,1,1,0,1,1,0,0,0,0,0,0,0,0,1,1
+REAL_385,High,High,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_387,High,Minimal or No Risk,1,0,0,1,0,0,0,0,0,1,0,0,0,1,1
+REAL_403,Limited,High,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_405,Limited,High,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_413,Minimal or No Risk,Minimal or No Risk,1,0,0,0,1,1,1,0,0,0,0,0,0,1,1
+REAL_444,Minimal or No Risk,Limited,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_446,Minimal or No Risk,High,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_449,Limited,Limited,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+REAL_459,Limited,High,1,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+REAL_462,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+REAL_467,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_471,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_474,Limited,Limited,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+REAL_475,Minimal or No Risk,Minimal or No Risk,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+REAL_482,Limited,Limited,1,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+REAL_493,Limited,Limited,1,0,0,0,1,0,0,0,0,0,0,0,0,1,1
+REAL_507,Limited,Minimal or No Risk,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1
