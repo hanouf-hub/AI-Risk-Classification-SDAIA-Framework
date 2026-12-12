@@ -1,0 +1,115 @@
+Case_ID,Annotator_1,Annotator_2,Final_Label
+REAL_301,High,High,High
+REAL_302,High,High,High
+REAL_303,Minimal or No Risk,Minimal or No Risk,Minimal or No Risk
+REAL_304,Limited,Limited,Limited
+REAL_306,High,High,High
+REAL_307,Limited,Limited,Limited
+REAL_308,Insufficient information,Insufficient information,Excluded
+REAL_309,High,High,High
+REAL_310,High,High,High
+REAL_311,High,High,High
+REAL_312,High,High,High
+REAL_313,Limited,Limited,Limited
+REAL_314,Insufficient information,Insufficient information,Excluded
+REAL_316,High,High,High
+REAL_317,High,Minimal or No Risk,Limited
+REAL_318,High,High,High
+REAL_319,Limited,Limited,Limited
+REAL_320,Limited,Limited,Limited
+REAL_321,High,High,High
+REAL_322,High,High,High
+REAL_323,High,High,High
+REAL_324,Limited,Limited,Limited
+REAL_325,High,High,High
+REAL_326,Insufficient information,High,High
+REAL_327,High,High,High
+REAL_329,High,High,High
+REAL_330,Limited,Limited,Limited
+REAL_331,High,High,High
+REAL_332,High,High,High
+REAL_333,Insufficient information,High,High
+REAL_334,High,High,High
+REAL_335,High,High,High
+REAL_336,Limited,Limited,Limited
+REAL_337,High,High,High
+REAL_338,Limited,Minimal or No Risk,Minimal or No Risk
+REAL_339,Minimal or No Risk,Limited,Limited
+REAL_340,High,Limited,High
+REAL_341,High,High,High
+REAL_342,High,High,High
+REAL_343,High,High,High
+REAL_344,Limited,Limited,Limited
+REAL_345,Insufficient information,Insufficient information,Excluded
+REAL_346,High,High,High
+REAL_347,High,Insufficient information,High
+REAL_348,Minimal or No Risk,Limited,Limited
+REAL_349,High,High,High
+REAL_350,High,High,High
+REAL_351,High,High,High
+REAL_352,High,High,High
+REAL_353,High,High,High
+REAL_354,High,High,High
+REAL_355,High,High,High
+REAL_356,High,High,High
+REAL_357,High,High,High
+REAL_358,High,High,High
+REAL_359,High,High,High
+REAL_360,High,Limited,High
+REAL_361,High,Limited,Limited
+REAL_362,Insufficient information,Insufficient information,Excluded
+REAL_363,High,High,High
+REAL_364,Limited,Limited,Limited
+REAL_365,Limited,Limited,Limited
+REAL_366,Limited,Limited,Limited
+REAL_367,High,High,High
+REAL_368,High,High,High
+REAL_369,High,High,High
+REAL_370,High,High,High
+REAL_371,High,High,High
+REAL_372,Minimal or No Risk,Minimal or No Risk,Minimal or No Risk
+REAL_373,High,Limited,Limited
+REAL_374,High,High,High
+REAL_375,Limited,Limited,Limited
+REAL_376,High,High,High
+REAL_377,High,High,High
+REAL_378,High,High,High
+REAL_379,Minimal or No Risk,Minimal or No Risk,Minimal or No Risk
+REAL_380,High,Limited,High
+REAL_381,High,High,High
+REAL_383,High,High,High
+REAL_384,High,High,High
+REAL_385,High,High,High
+REAL_386,High,High,High
+REAL_387,High,High,High
+REAL_388,High,High,High
+REAL_389,High,High,High
+REAL_390,High,High,High
+REAL_391,High,Limited,High
+REAL_392,High,High,High
+REAL_393,Limited,Limited,Limited
+REAL_394,High,High,High
+REAL_395,Minimal or No Risk,Limited,Limited
+REAL_396,High,High,High
+REAL_397,High,High,High
+REAL_398,High,High,High
+REAL_399,High,High,High
+REAL_400,Limited,Limited,Limited
+REAL_401,High,High,High
+REAL_402,High,Insufficient information,High
+REAL_403,High,Limited,Limited
+REAL_405,High,Limited,Limited
+REAL_406,Limited,Limited,Limited
+REAL_408,High,High,High
+REAL_409,High,High,High
+REAL_410,Insufficient information,High,Limited
+REAL_411,High,Limited,Limited
+REAL_412,Insufficient information,Limited,Limited
+REAL_413,Minimal or No Risk,Minimal or No Risk,Minimal or No Risk
+REAL_414,High,High,High
+REAL_415,High,High,High
+REAL_416,High,High,High
+REAL_417,High,High,High
+REAL_418,High,High,High
+REAL_419,High,High,High
+REAL_420,High,High,High
